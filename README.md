@@ -68,4 +68,4 @@ Expected Graduation: 2027
 
 
 - 📂 [View Complete Project on GitHub](https://github.com/BonagiriVardhan/QUICK-COMMMERCE-BUSINESS-INTELLIGENCE)
-- 📊 [View Power BI Dashboard](https://github.com/BonagiriVardhan/QUICK-COMMERCE-BUSINESS-INTELLIGENCE/blob/main/Quick-commerce-Business-Intelligence.pbix)
+- [📊 View Quick Commerce Power BI Dashboard](https://github.com/BonagiriVardhan/QUICK-COMMMERCE-BUSINESS-INTELLIGENCE/blob/main/Quick-commerce-Business-Intelligence.pbix)
